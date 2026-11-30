@@ -261,96 +261,30 @@ loadDefaultLandmarks();
   setTimeout(() => rentalMap.invalidateSize(), 400);
 }
 
-async function loadDefaultLandmarks() {
+function loadDefaultLandmarks() {
   if (!rentalMap || !rentalLandmarkLayer) return;
 
   rentalLandmarkLayer.clearLayers();
 
-  const bounds = rentalMap.getBounds();
-  const centre = bounds.getCenter();
+  const landmarks = [
+    {name:"Dartford Grammar School",lat:51.44515,lon:0.20547},
+    {name:"Dartford Grammar School for Girls",lat:51.44340,lon:0.20396},
+    {name:"Dartford Railway Station",lat:51.44742,lon:0.21912}
+  ];
 
-  // Search around the displayed rental area.
-  const radius = Math.min(
-    15000,
-    Math.max(4000, Math.round(
-      rentalMap.distance(
-        centre,
-        bounds.getNorthEast()
-      ) + 1000
-    ))
-  );
+  landmarks.forEach(place => {
+    L.marker([place.lat, place.lon], {
+      interactive: false,
+      icon: L.divIcon({
+        className: 'local-map-label',
+        html: '<span style="font-size:11px;font-weight:bold;color:#303030;white-space:nowrap;text-shadow:1px 1px 2px white,-1px -1px 2px white,1px -1px 2px white,-1px 1px 2px white;">'+esc(place.name)+'</span>',
+        iconSize: [0,0]
+      })
+    }).addTo(rentalLandmarkLayer);
+  });
 
-  const query =
-    '[out:json][timeout:25];(' +
-    'node(around:' + radius + ',' +
-      centre.lat + ',' + centre.lng +
-      ')["railway"="station"];' +
-    'way(around:' + radius + ',' +
-      centre.lat + ',' + centre.lng +
-      ')["railway"="station"];' +
-    'node(around:' + radius + ',' +
-      centre.lat + ',' + centre.lng +
-      ')["amenity"="school"];' +
-    'way(around:' + radius + ',' +
-      centre.lat + ',' + centre.lng +
-      ')["amenity"="school"];' +
-    ');out center 150;';
-
-  const output = $r('rentalNearby');
-  output.textContent =
-    'Loading nearby schools and railway stations…';
-
-  try {
-    const data = await fetchLandmarks(query);
-    const seen = new Set();
-    let count = 0;
-
-    for (const item of data.elements || []) {
-      const lat = Number(item.lat ?? item.center?.lat);
-      const lon = Number(item.lon ?? item.center?.lon);
-
-      if (!Number.isFinite(lat) ||
-          !Number.isFinite(lon)) continue;
-
-      const school = item.tags?.amenity === 'school';
-      const station = item.tags?.railway === 'station';
-
-      if (!school && !station) continue;
-
-      const name = item.tags?.name ||
-        (school ? 'Unnamed school' : 'Railway station');
-
-      const key = name + ':' +
-        lat.toFixed(3) + ':' + lon.toFixed(3);
-
-      if (seen.has(key)) continue;
-      seen.add(key);
-
-      const marker = L.circleMarker([lat,lon], {
-        radius: school ? 6 : 8,
-        color: '#ffffff',
-        weight: 2,
-        fillColor: school ? '#f0ad4e' : '#8657c9',
-        fillOpacity: 0.95
-      });
-
-      marker.bindPopup(
-        (school ? '🏫 ' : '🚉 ') + esc(name)
-      );
-
-      marker.addTo(rentalLandmarkLayer);
-      count++;
-    }
-
-    output.textContent =
-      count + ' nearby schools and stations mapped. ' +
-      'Blue: rentals · Orange: schools · Purple: stations.';
-
-  } catch (error) {
-    output.textContent =
-      'Nearby school and station markers are temporarily ' +
-      'unavailable. Property markers remain visible.';
-  }
+  $r('rentalNearby').textContent =
+    'Blue markers: available rentals. Local landmarks are labelled on the map.';
 }
 
 let rentalStarted = false;
