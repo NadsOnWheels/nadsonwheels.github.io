@@ -14,7 +14,7 @@ async function loadRentals() {
     const data=await response.json();
     rentals=(data.properties||[]).filter(x=>x.url&&x.title);
     $r('rentalStatus').textContent=rentals.length+' advertised rental listings · Updated '+(data.updated||'unknown')+(data.notice?' · '+data.notice:'');
-    const options='<option value="">Select a property…</option>'+rentals.map((x,i)=>'<option value="'+i+'">'+esc(x.title)+' · '+esc(x.price||'Price on enquiry')+'</option>').join('');
+    const options='<option value="">Show all rentals</option>'+rentals.map((x,i)=>'<option value="'+i+'">'+esc(x.title)+' · '+esc(x.price||'Price on enquiry')+'</option>').join('');
     $r('rentalSelect').innerHTML=options;
     $r('compareRental').innerHTML=options;
     if(!rentals.length) {
@@ -75,7 +75,13 @@ function ensureRentalMap(pos) {
 }
 async function rentalSelected() {
   const selected=$r('rentalSelect').value;
-  if(selected==='') return;
+  if(selected==='') {
+    ++rentalRequest;
+    ++amenityRequest;
+    $r('rentalDetails').innerHTML='';
+    await showAllRentals();
+    return;
+  }
   const property=rentals[Number(selected)];
   if(!property) return;
   const request=++rentalRequest;
@@ -86,6 +92,11 @@ async function rentalSelected() {
     const pos=await rentalLocation(property);
     if(request!==rentalRequest) return;
     ensureRentalMap(pos);
+    rentalLayer.clearLayers();
+    propertyMarker(pos).bindPopup(
+      esc(property.title)+' · '+esc(property.price)
+    );
+    loadDefaultLandmarks();
     await loadRentalAmenities();
   } catch(e) {
     if(request===rentalRequest) $r('rentalNearby').textContent='Location unavailable: '+e.message;
@@ -145,7 +156,7 @@ async function loadRentalAmenities() {
       rentalAmenityCache[key]=places;
     }
     if(request!==amenityRequest) return;
-    rentalLandmarkLayer.clearLayers();
+    loadDefaultLandmarks();
     if(!places.length) { output.innerHTML=fallback+'<p class="note">No local markers returned.</p>'; return; }
     output.innerHTML=places.map(place=>{
       const directions='https://www.google.com/maps/dir/?api=1&origin='+encodeURIComponent(pos.lat+','+pos.lon)+'&destination='+encodeURIComponent(place.lat+','+place.lon)+'&travelmode=walking';
