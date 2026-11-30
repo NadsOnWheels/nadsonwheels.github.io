@@ -69,9 +69,7 @@ function ensureRentalMap(pos) {
     rentalLayer=L.layerGroup().addTo(rentalMap);
     rentalLandmarkLayer=L.layerGroup().addTo(rentalMap);
   }
-  rentalLayer.clearLayers();
   rentalMap.setView([pos.lat,pos.lon],14,{animate:false});
-  propertyMarker(pos);
   requestAnimationFrame(()=>rentalMap.invalidateSize({pan:false,animate:false}));
   setTimeout(()=>rentalMap.invalidateSize({pan:false,animate:false}),500);
 }
@@ -147,14 +145,13 @@ async function loadRentalAmenities() {
       rentalAmenityCache[key]=places;
     }
     if(request!==amenityRequest) return;
-    rentalLayer.clearLayers();
-    propertyMarker(pos);
+    rentalLandmarkLayer.clearLayers();
     if(!places.length) { output.innerHTML=fallback+'<p class="note">No local markers returned.</p>'; return; }
     output.innerHTML=places.map(place=>{
       const directions='https://www.google.com/maps/dir/?api=1&origin='+encodeURIComponent(pos.lat+','+pos.lon)+'&destination='+encodeURIComponent(place.lat+','+place.lon)+'&travelmode=walking';
       return '<div class="rental-item"><strong>'+esc(place.name)+'</strong> · '+dist(pos,place)+' straight line <a href="'+directions+'" target="_blank" rel="noopener noreferrer">Walking route ↗</a></div>';
     }).join('');
-    places.forEach(place=>L.circleMarker([place.lat,place.lon],{radius:8,color:'#b88746',weight:3,fillColor:'#eabf82',fillOpacity:.95}).addTo(rentalLayer).bindPopup(esc(place.name)+' · '+dist(pos,place)));
+    places.forEach(place=>L.circleMarker([place.lat,place.lon],{radius:8,color:'#b88746',weight:3,fillColor:'#eabf82',fillOpacity:.95}).addTo(rentalLandmarkLayer).bindPopup(esc(place.name)+' · '+dist(pos,place)));
     rentalMap.invalidateSize({pan:false,animate:false});
   } catch(e) {
     if(request===amenityRequest) output.innerHTML=fallback+'<p class="note">Markers unavailable just now. The Google Maps search remains available.</p>';
