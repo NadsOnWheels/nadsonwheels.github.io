@@ -97,7 +97,7 @@ async function rentalSelected() {
       esc(property.title)+' · '+esc(property.price)
     );
     loadDefaultLandmarks();
-    await loadRentalAmenities();
+
   } catch(e) {
     if(request===rentalRequest) $r('rentalNearby').textContent='Location unavailable: '+e.message;
   }
@@ -304,7 +304,7 @@ function loadDefaultLandmarks() {
   });
 
   $r('rentalNearby').textContent =
-    'Blue markers: available rentals. Local landmarks are labelled on the map.';
+    '';
 }
 
 let rentalStarted = false;
