@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30 08:37 UTC",
+  "updated": "2026-12-01 09:30 UTC",
   "notice": "Public listings; confirm availability with Land Estates",
   "properties": [
     {
@@ -36,7 +36,7 @@
     },
     {
       "title": "Darenth Road,Dartford",
-      "price": "£1,850 pcm",
+      "price": "£1,800 pcm",
       "url": "https://www.landestate.co.uk/property-to-rent/dartford/darenth-roaddartford/",
       "location": "Darenth Road,Dartford, Kent, UK",
       "lat": 51.440565,
@@ -123,14 +123,6 @@
       "lon": 0.229643
     },
     {
-      "title": "Miskin Road, Dartford",
-      "price": "£2,000 pcm",
-      "url": "https://www.landestate.co.uk/property-to-rent/dartford/miskin-road-dartford/",
-      "location": "Miskin Road, Dartford, Kent, UK",
-      "lat": 51.444013,
-      "lon": 0.205999
-    },
-    {
       "title": "Phoenix Place, Dartford",
       "price": "£750 pcm",
       "url": "https://www.landestate.co.uk/property-to-rent/dartford/phoenix-place-dartford/",
@@ -193,14 +185,6 @@
       "location": "Waid Close, Dartford, Kent, UK",
       "lat": 51.444061,
       "lon": 0.22608
-    },
-    {
-      "title": "Wyatt Road,Dartford",
-      "price": "£1,600 pcm",
-      "url": "https://www.landestate.co.uk/property-to-rent/dartford/wyatt-roaddartford/",
-      "location": "Wyatt Road,Dartford, Kent, UK",
-      "lat": 51.460465,
-      "lon": 0.182684
     },
     {
       "title": "Chinbrook Crescent,Chinbrook",
