@@ -16,7 +16,7 @@ async function loadRentals() {
     $r('rentalStatus').textContent=rentals.length+' advertised rental listings · Updated '+(data.updated||'unknown')+(data.notice?' · '+data.notice:'');
     const options='<option value="">Show all rentals</option>'+rentals.map((x,i)=>'<option value="'+i+'">'+esc(x.title)+' · '+esc(x.price||'Price on enquiry')+'</option>').join('');
     $r('rentalSelect').innerHTML=options;
-    $r('compareRental').innerHTML=options;
+    
     if(!rentals.length) {
   $r('rentalStatus').textContent =
     'No current listings in the snapshot.';
@@ -320,6 +320,13 @@ const unique = [...new Map(
 ).values()];
 
 unique.forEach(place => {
+    const category = place.name.endsWith('Railway Station')
+      ? 'showStations'
+      : /\bgrammar\b/i.test(place.name)
+        ? 'showGrammar'
+        : 'showSchools';
+
+    if ($r(category)?.checked === false) return;
     L.circleMarker([place.lat, place.lon], {
       radius: 5,
       color: '#ffffff',
@@ -376,3 +383,14 @@ window.addEventListener('hashchange', () => {
 });
 
 initialiseVisibleRentalMap();
+function updateMarkerVisibility() {
+  if (!rentalMap) return;
+
+  if ($r('showProperties').checked) {
+    rentalMap.addLayer(rentalLayer);
+  } else {
+    rentalMap.removeLayer(rentalLayer);
+  }
+
+  loadDefaultLandmarks();
+}
