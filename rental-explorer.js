@@ -68,6 +68,7 @@ function ensureRentalMap(pos) {
     L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© OpenStreetMap contributors'}).addTo(rentalMap);
     rentalLayer=L.layerGroup().addTo(rentalMap);
     rentalLandmarkLayer=L.layerGroup().addTo(rentalMap);
+    rentalMap.on('zoomend', loadDefaultLandmarks);
   }
   rentalMap.setView([pos.lat,pos.lon],14,{animate:false});
   requestAnimationFrame(()=>rentalMap.invalidateSize({pan:false,animate:false}));
@@ -292,6 +293,8 @@ function loadDefaultLandmarks() {
       fillOpacity: 1,
       interactive: false
     }).addTo(rentalLandmarkLayer);
+    if (rentalMap.getZoom() < 14) return;
+
     L.marker([place.lat, place.lon], {
       interactive: false,
       icon: L.divIcon({
