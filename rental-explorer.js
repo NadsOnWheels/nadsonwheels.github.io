@@ -308,7 +308,7 @@ unique.forEach(place => {
       radius: 5,
       color: '#ffffff',
       weight: 2,
-      fillColor: '#ff7800',
+      fillColor: place.name.endsWith('Railway Station') ? '#dc2626' : '#ff7800',
       fillOpacity: 1,
       interactive: false
     }).addTo(rentalLandmarkLayer);
