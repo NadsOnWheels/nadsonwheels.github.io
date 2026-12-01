@@ -283,13 +283,22 @@ function loadDefaultLandmarks() {
     {name:"Dartford Railway Station",lat:51.44742,lon:0.21912}
   ];
 
-  landmarks.forEach(place => {
+    landmarks.forEach(place => {
+    L.circleMarker([place.lat, place.lon], {
+      radius: 5,
+      color: '#ffffff',
+      weight: 2,
+      fillColor: '#ff7800',
+      fillOpacity: 1,
+      interactive: false
+    }).addTo(rentalLandmarkLayer);
     L.marker([place.lat, place.lon], {
       interactive: false,
       icon: L.divIcon({
         className: 'local-map-label',
         html: '<span style="font-size:11px;font-weight:bold;color:#303030;white-space:nowrap;text-shadow:1px 1px 2px white,-1px -1px 2px white,1px -1px 2px white,-1px 1px 2px white;">'+esc(place.name)+'</span>',
-        iconSize: [0,0]
+                iconSize: [0,0],
+        iconAnchor: [-9,7]
       })
     }).addTo(rentalLandmarkLayer);
   });
