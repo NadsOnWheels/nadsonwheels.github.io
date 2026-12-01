@@ -295,7 +295,23 @@ function loadDefaultLandmarks() {
     {name:"Dartford Grammar School",lat:51.44515,lon:0.20547},
     {name:"Dartford Grammar School for Girls",lat:51.44340,lon:0.20396},
     {name:"Dartford Railway Station",lat:51.44742,lon:0.21912},
-{name:"Crayford Railway Station",lat:51.44828,lon:0.178936}
+{name:"Crayford Railway Station",lat:51.44828,lon:0.178936},
+{name:"Slade Green Railway Station",lat:51.4678,lon:0.1904},
+{name:"Erith Railway Station",lat:51.4816,lon:0.1754},
+{name:"Barnehurst Railway Station",lat:51.4648,lon:0.1597},
+{name:"Bexley Railway Station",lat:51.4402,lon:0.1483},
+{name:"Bexleyheath Railway Station",lat:51.4635,lon:0.1335},
+{name:"Albany Park Railway Station",lat:51.4358,lon:0.1264},
+{name:"Sidcup Railway Station",lat:51.4344,lon:0.1038},
+{name:"Stone Crossing Railway Station",lat:51.451397,lon:0.263925},
+{name:"Greenhithe Railway Station",lat:51.450636,lon:0.278981},
+{name:"Swanscombe Railway Station",lat:51.4491,lon:0.3095},
+{name:"Northfleet Railway Station",lat:51.4459,lon:0.3243},
+{name:"Ebbsfleet International Railway Station",lat:51.4431,lon:0.3208},
+{name:"Gravesend Railway Station",lat:51.4413,lon:0.3667},
+{name:"Swanley Railway Station",lat:51.3934,lon:0.1692},
+{name:"Farningham Road Railway Station",lat:51.4019,lon:0.2355},
+{name:"Longfield Railway Station",lat:51.3961,lon:0.3004}
   ];
 
     const combined = [...landmarks, ...extraSchools];
