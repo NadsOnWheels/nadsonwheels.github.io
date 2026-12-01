@@ -281,7 +281,8 @@ function loadDefaultLandmarks() {
   const landmarks = [
     {name:"Dartford Grammar School",lat:51.44515,lon:0.20547},
     {name:"Dartford Grammar School for Girls",lat:51.44340,lon:0.20396},
-    {name:"Dartford Railway Station",lat:51.44742,lon:0.21912}
+    {name:"Dartford Railway Station",lat:51.44742,lon:0.21912},
+{name:"Crayford Railway Station",lat:51.44828,lon:0.178936}
   ];
 
     landmarks.forEach(place => {
