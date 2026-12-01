@@ -273,6 +273,19 @@ loadDefaultLandmarks();
   setTimeout(() => rentalMap.invalidateSize(), 400);
 }
 
+let extraSchools = [];
+
+fetch('./schools.json')
+  .then(response => {
+    if (!response.ok) throw new Error('School data unavailable');
+    return response.json();
+  })
+  .then(data => {
+    extraSchools = data.landmarks || [];
+    loadDefaultLandmarks();
+  })
+  .catch(error => console.warn(error));
+
 function loadDefaultLandmarks() {
   if (!rentalMap || !rentalLandmarkLayer) return;
 
@@ -285,7 +298,12 @@ function loadDefaultLandmarks() {
 {name:"Crayford Railway Station",lat:51.44828,lon:0.178936}
   ];
 
-    landmarks.forEach(place => {
+    const combined = [...landmarks, ...extraSchools];
+const unique = [...new Map(
+  combined.map(place => [place.name, place])
+).values()];
+
+unique.forEach(place => {
     L.circleMarker([place.lat, place.lon], {
       radius: 5,
       color: '#ffffff',
