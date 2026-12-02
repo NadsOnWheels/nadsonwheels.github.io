@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02 09:29 UTC",
+  "updated": "2026-12-02 20:58 UTC",
   "notice": "Public listings; confirm availability with Land Estates",
   "properties": [
     {
@@ -116,11 +116,19 @@
     },
     {
       "title": "Hyde Grove, Dartford",
-      "price": "£1,475 pcm",
+      "price": "£1,450 pcm",
       "url": "https://www.landestate.co.uk/property-to-rent/dartford/hyde-grove-dartford/",
       "location": "Hyde Grove, Dartford, Kent, UK",
       "lat": 51.463729,
       "lon": 0.229643
+    },
+    {
+      "title": "Mill Pond Road, Dartford",
+      "price": "£1,450 pcm",
+      "url": "https://www.landestate.co.uk/property-to-rent/dartford/mill-pond-road-dartford/",
+      "location": "Mill Pond Road, Dartford, Kent, UK",
+      "lat": 51.447547,
+      "lon": 0.222124
     },
     {
       "title": "Phoenix Place, Dartford",
@@ -185,6 +193,14 @@
       "location": "Waid Close, Dartford, Kent, UK",
       "lat": 51.444061,
       "lon": 0.22608
+    },
+    {
+      "title": "Ingoldsby Road, Gravesend",
+      "price": "£1,650 pcm",
+      "url": "https://www.landestate.co.uk/property-to-rent/gravesend/ingoldsby-road-gravesend/",
+      "location": "Ingoldsby Road, Gravesend, Kent, UK",
+      "lat": 51.435729,
+      "lon": 0.394609
     },
     {
       "title": "Chinbrook Crescent,Chinbrook",
