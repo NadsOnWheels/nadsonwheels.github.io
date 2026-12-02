@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01 20:58 UTC",
+  "updated": "2026-12-02 09:29 UTC",
   "notice": "Public listings; confirm availability with Land Estates",
   "properties": [
     {
@@ -73,6 +73,14 @@
       "location": "Flat 3 Walterstown Court,Highfield Road,Dartford, Kent, UK",
       "lat": 51.443111,
       "lon": 0.212167
+    },
+    {
+      "title": "Flat B Moatfield House, Highfield Road,Dartford",
+      "price": "£1,050 pcm",
+      "url": "https://www.landestate.co.uk/property-to-rent/dartford/flat-b-moatfield-house-highfield-roaddartford/",
+      "location": "Flat B Moatfield House, Highfield Road,Dartford, Kent, UK",
+      "lat": 51.440811,
+      "lon": 0.212602
     },
     {
       "title": "Flat K Moatfield House,Highfield Road,Dartford",
