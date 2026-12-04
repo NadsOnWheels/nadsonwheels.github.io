@@ -115,45 +115,66 @@
       }
     ];
 
-    // Your personalised mystery-block collection.
-    const quotes = [
-      "Stress Eruption: Jade has reached critical capacity. All allies retreat three spaces.",
-      "Missing Keys found. Wrong hook. No one is blaming anyone...",
-      "Leak resolved! Ryan jubilant! 4 more waiting in his unread emails...!",
-      "Progress delay while you de-escalate Jade with dinosaur toy.",
-      "New office protocol dropped. You have yet to confirm you have read it. Meeting with Kim appears in diary. !!",
-      "Lewis saves the day. Everyone quietly downplays it.",
-      "Ryan is on annual leave. You are covering Maintenance. Frustration penalty.",
-      "LEGENDARY ITEM FOUND – Landlord has provided multiple sets of the correct keys!",
-      "Low energy day. Play Mario v Land Estates Game. Jade clearly put a lot of time into it. You should buy her a doughnut!",
-      "Property Let. Both Lewis and Layton think they deserve the credit. Things are volatile. You make it worse. Because funny!",
-      "The phone rings. Everyone recognises the number. Nobody answers...",
-      "Landlord has bought pastries! Cinnamon! Joy bonus followed by guilt penalty!",
-      "Lewis is on annual leave. Misery penalty!",
-      "Zoe receives deposit release confirmation from difficult landlord. Confused but happy.",
-      "You are sent to the post office to send a letter. You return 3 days later wearing Mouse Ears and drinking from a Euro Disney re-useable soda cup.",
-      "You have just remembered that you have a property viewing in 10 minutes. The correct keys are on the hook! Jubilation bonus!",
-      "Phone call with absolute doughnut. Frustration penalty!",
-      "New process. Everyone has a completely different understanding on how to implement. Competence penalty. Hilarity bonus.",
-      "🗣️ Unfiltered Wisdom: Jade says something nobody anticipated. Everyone freezes for five seconds.",
-      "🔥 Berserker Fury Meltdown: The office printer jams. Jade's power level increases by 300%.",
-      "🍄 SPECIAL POWER-UP: Jade is having a good day. All office productivity increases by 200%.",
-      "🗣️ Jade has said the quiet part out loud. The office requires a moment to recover.",
-      "🏆 Lewis: You're wrong. Nads: Your evidence is wrong. ACHIEVEMENT UNLOCKED: UNDEFEATED IN COMBAT!",
-      "🌶️ Lewis and Nads have discovered another spicy dip. The competition has escalated beyond reasonable limits.",
-      "🏡 Layton has completed a viewing. Inadvertently let the wrong yet still available property. Chaotic fortune bonus!",
-      "🔧 Ryan has defeated the Boiler Breakdown Beast. Another 17 repair requests have spawned.",
-      "⚖️ Zoe has completed three inventories, two checkouts and a court appearance. It's only Tuesday.",
-      "📁 Zoe has defeated the paperwork monster. A second folder has appeared.",
-      "🏖️ Kim has approved your annual leave. You have achieved the impossible: a day without emails.",
-      "☕ Ali has activated the Coffee & Creatine Protocol. Office energy restored to 100%.",
-      "💰 LEGENDARY LOOT! Ali has approved a pay rise!",
-      "📞 The phone rang twice. Everyone looked at you.",
-      "🖨️ Legendary item discovered: a printer that works on the first attempt.",
-      "🏡 A tenant has submitted every document correctly. MYTHICAL EVENT!",
-      "📁 Your inbox is empty. This is clearly a dream.",
-      "💎 Legendary item found: a stapler that actually staples."
-    ];
+   const successQuotes = [
+  "Landlord has bought pastries! Cinnamon! Joy bonus followed by guilt penalty!",
+  "Leak resolved! Ryan jubilant! 4 more waiting in his unread emails...!",
+  "Missing Keys found. Wrong hook. No one is blaming anyone...",
+  "Zoe receives deposit release confirmation from difficult landlord. Confused but happy.",
+  "You have just remembered that you have a property viewing in 10 minutes. The correct keys are on the hook! Jubilation bonus!",
+  "☕ Ali has activated the Coffee & Creatine Protocol. Office energy restored to 100%."
+];
+
+const boxQuotes = [
+  "Property Let. Both Lewis and Layton think they deserve the credit. Things are volatile. You make it worse. Because funny!",
+  "You are sent to the post office to send a letter. You return 3 days later wearing Mouse Ears and drinking from a Euro Disney re-useable soda cup.",
+  "🌶️ Lewis and Nads have discovered another spicy dip. The competition has escalated beyond reasonable limits.",
+  "A much-needed lull in phone calls. Everyone uses the time constructively by trying to get Layton to say the word f....",
+  "Zoe cracks open a Pepsi and thinks on her life choices...",
+  "Lewis claps. Jade flinches. Lewis smirks. This is toxic.",
+  "Ryan mentions he has a date. All work temporarily ceases in favour of convincing him that he has already been friendzoned.",
+  "🎮 GTA 6 Launch day. Every office is empty. No progress will be made today.",
+  "'The smell' has been traced back to a 3 week old sandwich. It is now sentient and knows Jade's name.",
+  "Ryan has successfully navigated the office car park. The bodywork remains unconvinced.",
+  "A biscuit has been found in the recycling bin. A team meeting has been scheduled for 2pm."
+];
+
+const penaltyQuotes = [
+  "Phone call with absolute doughnut. Frustration penalty!",
+  "The phone rings. Everyone recognises the number. Nobody answers...",
+  "Low energy day. Play Mario v Land Estates Game. Jade clearly put a lot of time into it. You should buy her a doughnut!",
+  "New office protocol dropped. You have yet to confirm you have read it. Meeting with Kim appears in diary. !!",
+  "Berserker Fury Meltdown: Jade has reached critical capacity. All allies retreat three spaces."
+];
+
+const quoteBags = new Map();
+const lastQuotes = new Map();
+
+function nextQuote(collection) {
+  let bag = quoteBags.get(collection);
+
+  if (!bag || bag.length === 0) {
+    bag = [...collection];
+
+    for (let i = bag.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [bag[i], bag[j]] = [bag[j], bag[i]];
+    }
+
+    if (bag.length > 1 &&
+        bag[bag.length - 1] === lastQuotes.get(collection)) {
+      [bag[0], bag[bag.length - 1]] =
+        [bag[bag.length - 1], bag[0]];
+    }
+
+    quoteBags.set(collection, bag);
+  }
+
+  const quote = bag.pop();
+  lastQuotes.set(collection, quote);
+  return quote;
+}
+
+
 
     const records = {
       best:0,bestWorld:1,played:0,wins:0,runs:[]
@@ -341,23 +362,12 @@
       setupStage();
     }
 
-    function hitBlock(b) {
-      if(b.used)return;
-      b.used=true;
-      gain(100);
-      // One in forty chance, separate from ordinary quotes.
-      if(Math.floor(Math.random()*40)===0) {
-        message(
-          '🎮 GTA 6 Launch day. The office is empty. No progress will be made today.',
-          6
-        );
-      } else if(Math.random()<0.3) {
-        message(stages[stage].block,6);
-      } else {
-        message(quotes[Math.floor(Math.random()*quotes.length)],6);
-      }
-    }
-
+function hitBlock(b) {
+  if(b.used)refunction loseLife() {turn;
+  b.used=true;
+  gain(100);
+  message(nextQuote(boxQuotes),6);
+}
     function update() {
       if(!running)return;
       if(invincible>0)invincible--;
@@ -427,9 +437,10 @@
         if(e.x<20 || e.x>WORLD-60)e.vx*=-1;
         if(overlap(player,e)) {
           if(player.vy>0 && oldY+player.h<=e.y+10) {
-            e.alive=false;
-            player.vy=-6;
-            gain(100);
+e.alive=false;
+player.vy=-6;
+gain(100);
+message(nextQuote(successQuotes),6);
           } else {
             loseLife();
           }
@@ -507,7 +518,7 @@
         if(!e.alive)continue;
         const x=e.x-camera;
         rect(x,e.y,22,22,
-          stage===2?'#b53d53':'#925a43');
+          '#9333ea');
         rect(x+4,e.y+6,5,5,'#fff');
         rect(x+13,e.y+6,5,5,'#fff');
         rect(x+6,e.y+8,2,3,'#17243b');
