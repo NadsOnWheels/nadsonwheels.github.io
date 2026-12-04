@@ -59,7 +59,7 @@
         <button id="nadsJump">⬆ JUMP</button>
         <button id="nadsRight">▶</button>
       </div>
-      <p class="small">PC: ← → to move, Space or ↑ to jump.<br>
+      <p class="small" style="margin-top:36px;user-select:none;-webkit-user-select:none;pointer-events:none">PC: ← → to move, Space or ↑ to jump.<br>
       Mobile: hold arrows and tap JUMP.<br>
       Collect coins, hit mystery blocks, reach the green pipe!</p>
       <section class="hall">
@@ -300,7 +300,7 @@ function nextQuote(collection) {
         vx:i%2?-0.55:0.55,alive:true
       }));
       hud();
-      message(stages[stage].intro,5);
+      message('The quest for 5:30 continues!',5);
     }
 
     function start() {
@@ -456,7 +456,7 @@ message(nextQuote(successQuotes),6);
 
       if(!friendSeen && player.x>WORLD-350) {
         friendSeen=true;
-        message(stages[stage].friend,6);
+        message(nextQuote(successQuotes),6);
         gain(150);
       }
 
@@ -572,7 +572,7 @@ message(nextQuote(successQuotes),6);
       }
 
       if(messageUntil<now && running) {
-        $('nadsMessage').textContent=stages[stage].intro;
+        $('nadsMessage').textContent='The quest for 5:30 continues!';
         messageUntil=Infinity;
       }
 
