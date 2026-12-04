@@ -319,29 +319,34 @@ function nextQuote(collection) {
       raf=requestAnimationFrame(loop);
     }
 
-    function loseLife() {
-      if(invincible>0)return;
-      lives--;
-      hud();
-      if(lives<=0) {
-        running=false;
-        recordRun();
-        message(
-          score>startingBest
-            ?'🏆 NEW HIGH SCORE! Lewis has requested a recount.'
-            :'GAME OVER! The Monday Morning Inbox wins.',
-          99
-        );
-        $('nadsStart').textContent='↻ TRY AGAIN';
-        return;
-      }
-      player.x=Math.max(48,Math.floor(player.x/400)*400-100);
-      player.y=GROUND-25;
-      player.vy=0;
-      invincible=95;
-      message('Unexpected office emergency! One life deducted.',3);
-    }
+function loseLife() {
+  if(invincible>0 || !running)return;
+  lives--;
+  hud();
 
+  const penalty = nextQuote(penaltyQuotes);
+
+  if(lives<=0) {
+    running=false;
+    recordRun();
+
+    message(
+      (score>startingBest
+        ? "🏆 NEW HIGH SCORE! Lewis has requested a recount. "
+        : "GAME OVER! ") + penalty,
+      99
+    );
+
+    $('nadsStart').textContent='↻ TRY AGAIN';
+    return;
+  }
+
+  player.x=Math.max(48,Math.floor(player.x/400)*400-100);
+  player.y=GROUND-25;
+  player.vy=0;
+  invincible=95;
+  message(penalty,6);
+}
     function nextStage() {
       gain(500);
       if(stage===3) {
@@ -363,7 +368,7 @@ function nextQuote(collection) {
     }
 
 function hitBlock(b) {
-  if(b.used)refunction loseLife() {turn;
+  if(b.used)return;
   b.used=true;
   gain(100);
   message(nextQuote(boxQuotes),6);
