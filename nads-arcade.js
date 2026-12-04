@@ -86,7 +86,7 @@
     ctx.imageSmoothingEnabled = false;
 
     const W = 480, H = 256, GROUND = 216, WORLD = 1900;
-    const SAVE = 'nadsWorldHallV1';
+    const SAVE = 'nadsOfficialHallV1';
 
     const stages = [
       {
@@ -187,14 +187,14 @@ function nextQuote(collection) {
       if(!Array.isArray(records.runs)) records.runs=[];
       records.best=Math.max(
         Number(records.best)||0,
-        Number(localStorage.getItem('nadsWorldBest'))||0
+       Number(localStorage.getItem('nadsOfficialBest'))||0
       );
     } catch(e) {}
 
     function save() {
       try {
         localStorage.setItem(SAVE,JSON.stringify(records));
-        localStorage.setItem('nadsWorldBest',String(records.best));
+        localStorage.setItem('nadsOfficialBest',String(records.best));
       } catch(e) {}
     }
 
