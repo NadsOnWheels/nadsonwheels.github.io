@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07 20:33 UTC",
+  "updated": "2026-12-08 19:21 UTC",
   "notice": "Public listings; confirm availability with Land Estates",
   "properties": [
     {
@@ -107,10 +107,10 @@
       "lon": 0.223227
     },
     {
-      "title": "Gladstone Road,Dartford",
+      "title": "Gladstone Road, Dartford",
       "price": "£1,525 pcm",
       "url": "https://www.landestate.co.uk/property-to-rent/dartford/gladstone-roaddartford/",
-      "location": "Gladstone Road,Dartford, Kent, UK",
+      "location": "Gladstone Road, Dartford, Kent, UK",
       "lat": 51.446383,
       "lon": 0.22423
     },
@@ -137,6 +137,14 @@
       "location": "Mill Pond Road, Dartford, Kent, UK",
       "lat": 51.447547,
       "lon": 0.222124
+    },
+    {
+      "title": "Moatfield House,Highfield Road,Dartford",
+      "price": "£900 pcm",
+      "url": "https://www.landestate.co.uk/property-to-rent/dartford/moatfield-househighfield-roaddartford/",
+      "location": "Moatfield House,Highfield Road,Dartford, Kent, UK",
+      "lat": 51.440811,
+      "lon": 0.212602
     },
     {
       "title": "Phoenix Place, Dartford",
