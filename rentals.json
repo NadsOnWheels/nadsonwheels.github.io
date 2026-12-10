@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09 22:08 UTC",
+  "updated": "2026-12-10 23:48 UTC",
   "notice": "Public listings; confirm availability with Land Estates",
   "properties": [
     {
@@ -17,30 +17,6 @@
       "location": "Bull Head Yard, Dartford High Street,Dartford, Kent, UK",
       "lat": 51.444683,
       "lon": 0.217982
-    },
-    {
-      "title": "Cairns Close,Dartford",
-      "price": "£1,900 pcm",
-      "url": "https://www.landestate.co.uk/property-to-rent/dartford/cairns-closedartford/",
-      "location": "Cairns Close,Dartford, Kent, UK",
-      "lat": 51.45242,
-      "lon": 0.211284
-    },
-    {
-      "title": "Conisborough Court, Osbourne Road, Dartford",
-      "price": "£1,150 pcm",
-      "url": "https://www.landestate.co.uk/property-to-rent/dartford/conisborough-court-osbourne-road-dartford-2/",
-      "location": "Conisborough Court, Osbourne Road, Dartford, Kent, UK",
-      "lat": 51.446773,
-      "lon": 0.238138
-    },
-    {
-      "title": "Darenth Road,Dartford",
-      "price": "£1,800 pcm",
-      "url": "https://www.landestate.co.uk/property-to-rent/dartford/darenth-roaddartford/",
-      "location": "Darenth Road,Dartford, Kent, UK",
-      "lat": 51.440565,
-      "lon": 0.224782
     },
     {
       "title": "Dorney Place, Dartford",
@@ -67,6 +43,14 @@
       "lon": 0.213393
     },
     {
+      "title": "Flat 1 Thistle Court,Churchill Close,Dartford",
+      "price": "£1,200 pcm",
+      "url": "https://www.landestate.co.uk/property-to-rent/dartford/flat-1-thistle-courtchurchill-closedartford/",
+      "location": "Flat 1 Thistle Court,Churchill Close,Dartford, Kent, UK",
+      "lat": 51.436749,
+      "lon": 0.237011
+    },
+    {
       "title": "Flat 12 Moatfield House,Highfield Road,Dartford",
       "price": "£975 pcm",
       "url": "https://www.landestate.co.uk/property-to-rent/dartford/flat-12-moatfield-househighfield-roaddartford/",
@@ -83,12 +67,12 @@
       "lon": 0.212167
     },
     {
-      "title": "Flat B Moatfield House, Highfield Road,Dartford",
-      "price": "£1,050 pcm",
-      "url": "https://www.landestate.co.uk/property-to-rent/dartford/flat-b-moatfield-house-highfield-roaddartford/",
-      "location": "Flat B Moatfield House, Highfield Road,Dartford, Kent, UK",
-      "lat": 51.440811,
-      "lon": 0.212602
+      "title": "Flat 9 Eloise Court, Hawley Road,Dartford",
+      "price": "£1,250 pcm",
+      "url": "https://www.landestate.co.uk/property-to-rent/dartford/flat-9-eloise-court-hawley-roaddartford/",
+      "location": "Flat 9 Eloise Court, Hawley Road,Dartford, Kent, UK",
+      "lat": 51.431894,
+      "lon": 0.218343
     },
     {
       "title": "Flat K Moatfield House,Highfield Road,Dartford",
@@ -129,14 +113,6 @@
       "location": "Hyde Grove, Dartford, Kent, UK",
       "lat": 51.463729,
       "lon": 0.229643
-    },
-    {
-      "title": "Mill Pond Road, Dartford",
-      "price": "£1,450 pcm",
-      "url": "https://www.landestate.co.uk/property-to-rent/dartford/mill-pond-road-dartford/",
-      "location": "Mill Pond Road, Dartford, Kent, UK",
-      "lat": 51.447547,
-      "lon": 0.222124
     },
     {
       "title": "Moatfield House,Highfield Road,Dartford",
@@ -193,6 +169,14 @@
       "location": "The Brent, Kent, UK",
       "lat": 51.44165,
       "lon": 0.232935
+    },
+    {
+      "title": "Vauxhall Place, Dartford",
+      "price": "£1,500 pcm",
+      "url": "https://www.landestate.co.uk/property-to-rent/dartford/vauxhall-place-dartford/",
+      "location": "Vauxhall Place, Dartford, Kent, UK",
+      "lat": 51.441291,
+      "lon": 0.215694
     },
     {
       "title": "Waid Close, Dartford",
