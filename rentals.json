@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10 23:48 UTC",
+  "updated": "2026-12-13 22:39 UTC",
   "notice": "Public listings; confirm availability with Land Estates",
   "properties": [
     {
@@ -17,6 +17,14 @@
       "location": "Bull Head Yard, Dartford High Street,Dartford, Kent, UK",
       "lat": 51.444683,
       "lon": 0.217982
+    },
+    {
+      "title": "Conisborough Court, Osbourne Road, Dartford",
+      "price": "£1,150 pcm",
+      "url": "https://www.landestate.co.uk/property-to-rent/dartford/conisborough-court-osbourne-road-dartford-2/",
+      "location": "Conisborough Court, Osbourne Road, Dartford, Kent, UK",
+      "lat": 51.446773,
+      "lon": 0.238138
     },
     {
       "title": "Dorney Place, Dartford",
@@ -185,6 +193,22 @@
       "location": "Waid Close, Dartford, Kent, UK",
       "lat": 51.444061,
       "lon": 0.22608
+    },
+    {
+      "title": "Aperfield Road, Erith",
+      "price": "£800 pcm",
+      "url": "https://www.landestate.co.uk/property-to-rent/erith/aperfield-road-erith-2/",
+      "location": "Aperfield Road, Erith, Kent, UK",
+      "lat": 51.476997,
+      "lon": 0.185674
+    },
+    {
+      "title": "Aperfield Road, Erith",
+      "price": "£700 pcm",
+      "url": "https://www.landestate.co.uk/property-to-rent/erith/aperfield-road-erith/",
+      "location": "Aperfield Road, Erith, Kent, UK",
+      "lat": 51.478233,
+      "lon": 0.185436
     },
     {
       "title": "Ingoldsby Road, Gravesend",
