@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16 02:50 UTC",
+  "updated": "2026-12-16 17:48 UTC",
   "notice": "Public listings; confirm availability with Land Estates",
   "properties": [
     {
@@ -17,6 +17,14 @@
       "location": "Bull Head Yard, Dartford High Street,Dartford, Kent, UK",
       "lat": 51.444683,
       "lon": 0.217982
+    },
+    {
+      "title": "Cairns Close,Dartford",
+      "price": "£1,900 pcm",
+      "url": "https://www.landestate.co.uk/property-to-rent/dartford/cairns-closedartford/",
+      "location": "Cairns Close,Dartford, Kent, UK",
+      "lat": 51.45242,
+      "lon": 0.211284
     },
     {
       "title": "Dorney Place, Dartford",
@@ -75,14 +83,6 @@
       "lon": 0.212602
     },
     {
-      "title": "Fulwich Road, Dartford",
-      "price": "£900 pcm",
-      "url": "https://www.landestate.co.uk/property-to-rent/dartford/fulwich-road-dartford/",
-      "location": "Fulwich Road, Dartford, Kent, UK",
-      "lat": 51.446842,
-      "lon": 0.223227
-    },
-    {
       "title": "Gladstone Road, Dartford",
       "price": "£1,525 pcm",
       "url": "https://www.landestate.co.uk/property-to-rent/dartford/gladstone-roaddartford/",
@@ -97,14 +97,6 @@
       "location": "Howard Road,Dartford, Kent, UK",
       "lat": 51.444759,
       "lon": 0.233669
-    },
-    {
-      "title": "Hyde Grove, Dartford",
-      "price": "£1,450 pcm",
-      "url": "https://www.landestate.co.uk/property-to-rent/dartford/hyde-grove-dartford/",
-      "location": "Hyde Grove, Dartford, Kent, UK",
-      "lat": 51.463729,
-      "lon": 0.229643
     },
     {
       "title": "Moatfield House,Highfield Road,Dartford",
@@ -123,14 +115,6 @@
       "lon": 0.214265
     },
     {
-      "title": "Priory Road, Dartford",
-      "price": "£950 pcm",
-      "url": "https://www.landestate.co.uk/property-to-rent/dartford/priory-road-dartford/",
-      "location": "Priory Road, Dartford, Kent, UK",
-      "lat": 51.450851,
-      "lon": 0.212738
-    },
-    {
       "title": "Priory Road,Room 1 (A),Dartford",
       "price": "£950 pcm",
       "url": "https://www.landestate.co.uk/property-to-rent/dartford/priory-roadroom-1-adartford/",
@@ -145,14 +129,6 @@
       "location": "St Albans Road,Room 4,Dartford, Kent, UK",
       "lat": 51.446384,
       "lon": 0.22828
-    },
-    {
-      "title": "The Brent",
-      "price": "£900 pcm",
-      "url": "https://www.landestate.co.uk/property-to-rent/dartford/the-brent-2/",
-      "location": "The Brent, Kent, UK",
-      "lat": 51.44165,
-      "lon": 0.232935
     },
     {
       "title": "The Brent",
