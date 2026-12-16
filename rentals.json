@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13 22:39 UTC",
+  "updated": "2026-12-16 02:50 UTC",
   "notice": "Public listings; confirm availability with Land Estates",
   "properties": [
     {
@@ -17,14 +17,6 @@
       "location": "Bull Head Yard, Dartford High Street,Dartford, Kent, UK",
       "lat": 51.444683,
       "lon": 0.217982
-    },
-    {
-      "title": "Conisborough Court, Osbourne Road, Dartford",
-      "price": "£1,150 pcm",
-      "url": "https://www.landestate.co.uk/property-to-rent/dartford/conisborough-court-osbourne-road-dartford-2/",
-      "location": "Conisborough Court, Osbourne Road, Dartford, Kent, UK",
-      "lat": 51.446773,
-      "lon": 0.238138
     },
     {
       "title": "Dorney Place, Dartford",
@@ -73,14 +65,6 @@
       "location": "Flat 3 Walterstown Court,Highfield Road,Dartford, Kent, UK",
       "lat": 51.443111,
       "lon": 0.212167
-    },
-    {
-      "title": "Flat 9 Eloise Court, Hawley Road,Dartford",
-      "price": "£1,250 pcm",
-      "url": "https://www.landestate.co.uk/property-to-rent/dartford/flat-9-eloise-court-hawley-roaddartford/",
-      "location": "Flat 9 Eloise Court, Hawley Road,Dartford, Kent, UK",
-      "lat": 51.431894,
-      "lon": 0.218343
     },
     {
       "title": "Flat K Moatfield House,Highfield Road,Dartford",
@@ -228,7 +212,7 @@
     },
     {
       "title": "Guerin Mews, Fawkham Road, West Kingsdown, Sevenoaks",
-      "price": "£2,300 pcm",
+      "price": "£2,250 pcm",
       "url": "https://www.landestate.co.uk/property-to-rent/sevenoaks/guerin-mews-fawkham-road-west-kingsdown-sevenoaks-2/",
       "location": "Guerin Mews, Fawkham Road, West Kingsdown, Sevenoaks, Kent, UK",
       "lat": 51.388118,
@@ -236,7 +220,7 @@
     },
     {
       "title": "Guerin Mews, Fawkham Road, West Kingsdown, Sevenoaks",
-      "price": "£2,800 pcm",
+      "price": "£2,750 pcm",
       "url": "https://www.landestate.co.uk/property-to-rent/sevenoaks/guerin-mews-fawkham-road-west-kingsdown-sevenoaks/",
       "location": "Guerin Mews, Fawkham Road, West Kingsdown, Sevenoaks, Kent, UK",
       "lat": 51.388119,
