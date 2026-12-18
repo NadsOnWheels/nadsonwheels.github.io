@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17 14:00 UTC",
+  "updated": "2026-12-18 13:41 UTC",
   "notice": "Public listings; confirm availability with Land Estates",
   "properties": [
     {
@@ -49,6 +49,14 @@
       "location": "Essex Road,Dartford, Kent, UK",
       "lat": 51.446006,
       "lon": 0.213393
+    },
+    {
+      "title": "Farnol Road,Dartford",
+      "price": "£1,850 pcm",
+      "url": "https://www.landestate.co.uk/property-to-rent/dartford/farnol-roaddartford-2/",
+      "location": "Farnol Road,Dartford, Kent, UK",
+      "lat": 51.453471,
+      "lon": 0.232215
     },
     {
       "title": "Flat 1 Thistle Court,Churchill Close,Dartford",
@@ -115,6 +123,14 @@
       "lon": 0.214265
     },
     {
+      "title": "Priory Road, Dartford",
+      "price": "£1,000 pcm",
+      "url": "https://www.landestate.co.uk/property-to-rent/dartford/priory-road-dartford/",
+      "location": "Priory Road, Dartford, Kent, UK",
+      "lat": 51.453826,
+      "lon": 0.212082
+    },
+    {
       "title": "Priory Road,Room 1 (A),Dartford",
       "price": "£950 pcm",
       "url": "https://www.landestate.co.uk/property-to-rent/dartford/priory-roadroom-1-adartford/",
@@ -172,7 +188,7 @@
     },
     {
       "title": "Ingoldsby Road, Gravesend",
-      "price": "£1,650 pcm",
+      "price": "£1,600 pcm",
       "url": "https://www.landestate.co.uk/property-to-rent/gravesend/ingoldsby-road-gravesend/",
       "location": "Ingoldsby Road, Gravesend, Kent, UK",
       "lat": 51.435729,
