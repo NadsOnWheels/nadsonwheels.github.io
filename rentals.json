@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20 22:10 UTC",
+  "updated": "2026-12-21 16:41 UTC",
   "notice": "Public listings; confirm availability with Land Estates",
   "properties": [
     {
@@ -139,6 +139,14 @@
       "lon": 0.212413
     },
     {
+      "title": "Shirley Close, Dartford",
+      "price": "£1,400 pcm",
+      "url": "https://www.landestate.co.uk/property-to-rent/dartford/shirley-close-dartford-2/",
+      "location": "Shirley Close, Dartford, Kent, UK",
+      "lat": 51.455001,
+      "lon": 0.205351
+    },
+    {
       "title": "St Albans Road,Room 4,Dartford",
       "price": "£700 pcm",
       "url": "https://www.landestate.co.uk/property-to-rent/dartford/st-albans-roadroom-4dartford/",
@@ -148,11 +156,11 @@
     },
     {
       "title": "The Brent",
-      "price": "£900 pcm",
+      "price": "£950 pcm",
       "url": "https://www.landestate.co.uk/property-to-rent/dartford/the-brent/",
       "location": "The Brent, Kent, UK",
-      "lat": 51.44165,
-      "lon": 0.232935
+      "lat": 51.442211,
+      "lon": 0.231519
     },
     {
       "title": "Vauxhall Place, Dartford",
@@ -193,6 +201,14 @@
       "location": "Ingoldsby Road, Gravesend, Kent, UK",
       "lat": 51.435729,
       "lon": 0.394609
+    },
+    {
+      "title": "Chinbrook Crescent,Chinbrook",
+      "price": "£1,600 pcm",
+      "url": "https://www.landestate.co.uk/property-to-rent/london/chinbrook-crescentchinbrook/",
+      "location": "Chinbrook Crescent,Chinbrook, Kent, UK",
+      "lat": 51.4313,
+      "lon": 0.02252
     },
     {
       "title": "Guerin Mews, Fawkham Road, West Kingsdown, Sevenoaks",
