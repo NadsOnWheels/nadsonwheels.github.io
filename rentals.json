@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31 00:22 UTC",
+  "updated": "2026-12-31 15:06 UTC",
   "notice": "Public listings; confirm availability with Land Estates",
   "properties": [
     {
@@ -73,6 +73,14 @@
       "location": "Flat 3 Walterstown Court,Highfield Road,Dartford, Kent, UK",
       "lat": 51.443111,
       "lon": 0.212167
+    },
+    {
+      "title": "Flat 9 Churchill Park,36 Attlee Drive,Dartford",
+      "price": "£1,150 pcm",
+      "url": "https://www.landestate.co.uk/property-to-rent/dartford/flat-9-churchill-park36-attlee-drivedartford/",
+      "location": "Flat 9 Churchill Park,36 Attlee Drive,Dartford, Kent, UK",
+      "lat": 51.448631,
+      "lon": 0.233184
     },
     {
       "title": "Flat K Moatfield House,Highfield Road,Dartford",
